@@ -5,7 +5,8 @@ or episode, from any source. Subtitles only: this plugin plays nothing (`"capabi
 
 ## En español (lo que ve la persona)
 
-Instálalo desde **Plugins ▸ Recomendados**, o en **Plugins ▸ +** pega `kinotvapp/kino-plugin-subtitlecat`. Después,
+Búscalo por su nombre en **Plugins ▸ Agregar plugins**, o toca ahí **+** (en la TV, **Ajustes ▸ Plugins ▸ +**) y pega
+`kinotvapp/kino-plugin-subtitlecat`. Después,
 en el reproductor, toca **Subtítulos ▸ Buscar subtítulos en línea**: aparecen los de SubtitleCat bajo su nombre. La
 mayoría son **traducciones automáticas** de un original (casi siempre en inglés); Kino los marca "(traducido)" y los
 pone después de los hechos por personas del mismo idioma. "(Latinoamérica)" es la versión `es-419`.
